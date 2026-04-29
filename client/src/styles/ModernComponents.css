@@ -1,0 +1,242 @@
+/* Modern Components Styling */
+.layout-container {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+  margin: 0 auto !important;
+  text-align: center !important;
+}
+
+h2 {
+  text-align: center;
+  color: #ffffff;
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 50px;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(135deg, #3498db, #16a085);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.post-item {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 0 !important;
+  padding: 30px;
+  margin: 25px auto;
+  max-width: 900px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+}
+
+.post-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #3498db, #16a085, #2c3e50, #95a5a6);
+  background-size: 400% 100%;
+  animation: gradientShift 3s ease infinite;
+}
+
+.post-item:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  padding: 25px;
+  margin: 15px auto;
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 0 !important;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  text-align: left;
+}
+
+.todo-item:hover {
+  transform: translateY(-5px) scale(1.01);
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.15);
+}
+
+.album-item {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 0 !important;
+  padding: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.album-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #3498db, #16a085);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.album-item:hover::before {
+  transform: scaleX(1);
+}
+
+.album-item:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.15);
+}
+
+/* Navigation */
+nav {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 0 !important;
+  padding: 25px;
+  margin: 0 auto 40px auto;
+  max-width: 1200px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 0 !important;
+  background: rgba(255, 255, 255, 0.1);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+nav a:hover,
+nav a.active {
+  background: linear-gradient(135deg, #3498db, #16a085);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 15px 35px rgba(52, 152, 219, 0.3);
+}
+
+/* Form Components */
+.form-container {
+  max-width: 450px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 0 !important;
+  padding: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.add-post-section {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 0 !important;
+  padding: 30px;
+  margin: 0 auto 40px auto;
+  max-width: 900px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.add-post-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.15);
+}
+.edit-form {
+  background: rgba(255, 255, 255, 0.15) !important;
+  backdrop-filter: blur(20px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  border-radius: 0 !important;
+  padding: 25px !important;
+  margin: 20px 0 !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2) !important;
+}
+
+.edit-form input,
+.edit-form textarea {
+  width: 100% !important;
+  padding: 14px !important;
+  border: 1px solid rgba(255, 255, 255, 0.4) !important;
+  border-radius: 0 !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+  backdrop-filter: blur(10px) !important;
+  color: #fff !important;
+  margin-bottom: 15px !important;
+  box-sizing: border-box !important;
+  font-size: 14px !important;
+  font-family: inherit !important;
+}
+
+.edit-form input:focus,
+.edit-form textarea:focus {
+  outline: none !important;
+  border-color: rgba(52, 152, 219, 0.8) !important;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2) !important;
+}
+
+.edit-form textarea {
+  min-height: 120px !important;
+  resize: vertical !important;
+}
+
+.edit-form button {
+  padding: 10px 20px !important;
+  margin-right: 10px !important;
+  border: none !important;
+  border-radius: 0 !important;
+  cursor: pointer !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  transition: all 0.3s ease !important;
+}
+
+.edit-form button:first-child {
+  background: linear-gradient(135deg, #27ae60, #2ecc71) !important;
+  color: white !important;
+}
+
+.edit-form button:first-child:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 25px rgba(39, 174, 96, 0.4) !important;
+}
+
+.edit-form button:last-child {
+  background: linear-gradient(135deg, #95a5a6, #7f8c8d) !important;
+  color: white !important;
+}
+
+.edit-form button:last-child:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 25px rgba(149, 165, 166, 0.4) !important;
+}

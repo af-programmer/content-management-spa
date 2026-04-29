@@ -1,0 +1,97 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: #1a1f26;
+  padding: 30px;
+  border-radius: 0;
+  max-width: 500px;
+  width: 90%;
+  max-height: 80%;
+  overflow: auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  color: #e0e6ed;
+  border: 1px solid #2d3748;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #2d3748;
+  padding-bottom: 15px;
+}
+
+.modal-title {
+  margin: 0;
+  color: #e0e6ed;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.modal-close-button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 5px;
+  color: #9ca3af;
+}
+
+.modal-close-button:hover {
+  color: #e0e6ed;
+}
+
+.modal-footer {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.modal-close-footer-button {
+  padding: 8px 14px;
+  background-color: #0d47a1;
+  color: white;
+  border: 1px solid #0d47a1;
+  border-radius: 0;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.modal-close-footer-button:hover {
+  background-color: #082d5c;
+  border-color: #082d5c;
+}
+
+.user-info {
+  margin: 15px 0;
+}
+
+.user-info-item {
+  margin-bottom: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #2d3748;
+  color: #d1d5db;
+  font-size: 14px;
+}
+
+.user-info-item:last-child {
+  border-bottom: none;
+}
+
+.user-info-item strong {
+  color: #e0e6ed;
+  margin-right: 8px;
+  font-weight: 600;
+}

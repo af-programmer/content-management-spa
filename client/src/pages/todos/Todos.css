@@ -1,0 +1,174 @@
+.todos-content {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.todos-title {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #e0e6ed;
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  padding: 18px 24px;
+  margin: 12px 0;
+  background: #1a1f26;
+  border-radius: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  border: 1px solid #2d3748;
+  transition: all 0.2s ease;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.todo-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  border-color: #3d4758;
+  background: #212936;
+}
+
+.todo-checkbox {
+  width: 20px;
+  height: 20px;
+  accent-color: #43a047;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.todo-id {
+  min-width: 45px;
+  font-weight: 600;
+  color: #1e88e5;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.todo-title {
+  flex: 1;
+  color: #e0e6ed;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.todo-title.completed {
+  text-decoration: line-through;
+  color: #6b7280;
+  opacity: 0.7;
+}
+
+.error-message {
+  background: #e53935;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 0;
+  margin-bottom: 20px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(229, 57, 53, 0.3);
+}
+
+.search-info {
+  color: #e0e6ed;
+  font-size: 14px;
+  margin-bottom: 15px;
+  text-align: center;
+  background: #1a1f26;
+  padding: 12px 16px;
+  border-radius: 0;
+  border: 1px solid #2d3748;
+}
+
+.empty-message {
+  text-align: center;
+  color: #9ca3af;
+  padding: 60px 20px;
+  font-style: italic;
+  font-size: 1.1rem;
+  background: #1a1f26;
+  border-radius: 0;
+  border: 1px solid #2d3748;
+}
+
+.add-item-section {
+  display: flex;
+  gap: 0;
+  width: auto;
+  margin: 0 auto 20px auto;
+}
+
+.add-item-section input,
+.add-item-section textarea {
+  flex: 1;
+  padding: 10px 12px;
+  /* border: 1px solid #2d3748; */
+  /* border-radius: 0; */
+  font-size: 14px;
+}
+input {
+  border-radius: 0;
+}
+
+.add-item-section button {
+  padding: 10px 18px;
+  background: #0d47a1 !important;
+  color: white !important;
+  border: 1px solid #0d47a1 !important;
+  border-radius: 0 !important;
+  cursor: pointer;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.sort-section {
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.todos-controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  align-items: center;
+  width: 100%;
+  max-width: 900px;
+  justify-content: space-between;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.todos-controls .add-item-section {
+  flex: 0 0 auto;
+  width: auto;
+}
+
+.todos-controls .add-item-section input {
+  max-width: 150px;
+}
+
+.todos-controls .search-section {
+  flex: 0 0 auto;
+  width: auto;
+}
+
+.todos-controls .control-select {
+  flex: 0 0 auto;
+}
+
+.control-select {
+  background: #1a1f26;
+  border: 1px solid #2d3748;
+  border-radius: 0;
+  padding: 10px 12px;
+  font-weight: 500;
+  color: #e0e6ed;
+}

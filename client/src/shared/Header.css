@@ -1,0 +1,42 @@
+.header {
+  background: #1a1f26;
+  padding: 12px 20px;
+  border-bottom: 1px solid #2d3748;
+  border-radius: 0;
+  backdrop-filter: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1000;
+  box-sizing: border-box;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  height: 60px;
+  display: flex;
+  align-items: center;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 100%;
+  margin: 0 auto;
+  gap: 20px;
+  padding: 0 20px;
+  width: 100%;
+}
+
+.header-title {
+  margin: 0;
+  color: #1e88e5;
+  font-size: 20px;
+  font-weight: 700;
+  text-shadow: none;
+}
+
+.header-user-info {
+  font-size: 13px;
+  color: #9ca3af;
+}

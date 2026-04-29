@@ -1,0 +1,122 @@
+.login-container {
+  height: calc(100vh - 120px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #0f1419;
+}
+
+.login-card {
+  background-color: #1a1f26;
+  padding: 40px;
+  border-radius: 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #2d3748;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+body:has(.login-card) {
+  overflow: hidden;
+}
+
+body:has(.login-card) {
+  overflow: hidden;
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #e0e6ed;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #e0e6ed;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #2d3748;
+  border-radius: 0;
+  font-size: 14px;
+  background-color: #212936;
+  color: #e0e6ed;
+  font-family: inherit;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #0d47a1;
+  box-shadow: 0 0 0 3px rgba(13, 71, 161, 0.15);
+}
+
+.form-input:disabled {
+  background-color: #1a1f26;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: white;
+  margin-bottom: 15px;
+  padding: 12px;
+  background-color: #e53935;
+  border: 1px solid #c62828;
+  border-radius: 0;
+  text-align: center;
+}
+
+.submit-button {
+  width: 100%;
+  padding: 10px 14px;
+  color: white;
+  border: 1px solid #0d47a1;
+  border-radius: 0;
+  font-size: 14px;
+  margin-bottom: 15px;
+  background-color: #0d47a1;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.submit-button:disabled {
+  background-color: #616161;
+  border-color: #616161;
+  cursor: not-allowed;
+}
+
+.submit-button:hover:not(:disabled) {
+  background-color: #082d5c;
+  border-color: #082d5c;
+}
+
+.register-link-container {
+  text-align: center;
+}
+
+.register-link-text {
+  color: #9ca3af;
+}
+
+.register-link {
+  color: #0d47a1;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-link:hover {
+  text-decoration: underline;
+}
